@@ -1,0 +1,2 @@
+[12-01-2026 13:39:52] Player navyyy received first warning
+[12-01-2026 16:35:53] Player navyyy has been kicked for receiving 100 PenaltyPoints

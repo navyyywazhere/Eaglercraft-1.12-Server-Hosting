@@ -1,0 +1,9 @@
+{
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "taiga": "2026-01-09 19:42:03 +0000",
+      "taiga_hills": "2026-01-09 19:45:08 +0000"
+    },
+    "done": false
+  }
+}

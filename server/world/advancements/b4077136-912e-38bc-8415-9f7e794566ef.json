@@ -1,0 +1,15 @@
+{
+  "minecraft:adventure/root": {
+    "criteria": {
+      "killed_by_something": "2026-01-12 17:54:52 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "taiga": "2026-01-12 17:54:20 +0000",
+      "taiga_hills": "2026-01-12 17:55:11 +0000"
+    },
+    "done": false
+  }
+}

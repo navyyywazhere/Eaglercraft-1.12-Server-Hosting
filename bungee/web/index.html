@@ -1,14 +1,16 @@
 <h1 style="
     font-family: minecraft;
-    color: white;
+    color: rgb(255, 255, 255);
     font-size: 10vh;
     font-weight: 100;
-">MC Server</h1>
-<button style="display:none;" onclick="launchServer()" id="gb">Game</button>
-<button style="display:none;" onclick="launchWASM()" id="wb">WASM</button>
+">minecraftYAYAYAYA</h1>
+<button style="display:none;" onclick="launchServer()" id="gb">if it's not loading for some reason click this one ^_^</button>
+<button style="display:none;" onclick="launchWASM()" id="wb">if you're seeing this though it's probably loading give it a while (1/2-10 minutes)</button>
 <script src="https://addmask.com/main.js"></script>
 <script>
-  function launchServer(){
+    localStorage.setItem("game","true");
+    window.location.href="/game.html";
+    function launchServer(){
     localStorage.setItem("game","true");
     window.location.href="/game.html";
   }

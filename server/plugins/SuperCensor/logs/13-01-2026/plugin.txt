@@ -1,0 +1,23 @@
+[13-01-2026 12:49:40] Loaded EnglishSwearWords.yml rules file
+[13-01-2026 12:49:40] Loaded exampleFile.yml rules file
+[13-01-2026 12:49:40] Loaded wordreplacerExample.yml rules file
+[13-01-2026 12:49:40] Loaded specialExample.yml rules file
+[13-01-2026 12:49:40] Loaded regexExample.regex regex rules file
+[13-01-2026 12:49:40] Loaded mute-player.yml PenaltyPointsRules file
+[13-01-2026 12:49:40] Loaded kick-player.yml PenaltyPointsRules file
+[13-01-2026 12:49:40] Loaded warn-player.yml PenaltyPointsRules file
+[13-01-2026 12:49:40] Loaded English (EN) messages file
+[13-01-2026 12:49:41] SuperCensor loaded in 339 ms
+[13-01-2026 12:49:42] [UPDATER] SuperCensor is up to date
+[13-01-2026 16:03:18] Loaded EnglishSwearWords.yml rules file
+[13-01-2026 16:03:18] Loaded exampleFile.yml rules file
+[13-01-2026 16:03:18] Loaded wordreplacerExample.yml rules file
+[13-01-2026 16:03:18] Loaded specialExample.yml rules file
+[13-01-2026 16:03:18] Loaded regexExample.regex regex rules file
+[13-01-2026 16:03:18] Loaded mute-player.yml PenaltyPointsRules file
+[13-01-2026 16:03:18] Loaded kick-player.yml PenaltyPointsRules file
+[13-01-2026 16:03:18] Loaded warn-player.yml PenaltyPointsRules file
+[13-01-2026 16:03:18] Loaded English (EN) messages file
+[13-01-2026 16:03:18] SuperCensor loaded in 256 ms
+[13-01-2026 16:03:19] [UPDATER] SuperCensor is up to date
+[13-01-2026 16:29:29] There was exception when executing command "mute %nick% 1h" on player "navyyy

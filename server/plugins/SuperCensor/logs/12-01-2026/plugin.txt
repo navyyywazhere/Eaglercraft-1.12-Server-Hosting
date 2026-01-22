@@ -1,0 +1,46 @@
+[12-01-2026 12:44:51] Loaded EnglishSwearWords.yml rules file
+[12-01-2026 12:44:51] Loaded exampleFile.yml rules file
+[12-01-2026 12:44:51] Loaded wordreplacerExample.yml rules file
+[12-01-2026 12:44:51] Loaded specialExample.yml rules file
+[12-01-2026 12:44:51] Loaded regexExample.regex regex rules file
+[12-01-2026 12:44:51] Loaded mute-player.yml PenaltyPointsRules file
+[12-01-2026 12:44:51] Loaded kick-player.yml PenaltyPointsRules file
+[12-01-2026 12:44:51] Loaded warn-player.yml PenaltyPointsRules file
+[12-01-2026 12:44:52] Loaded English (EN) messages file
+[12-01-2026 12:44:52] SuperCensor loaded in 363 ms
+[12-01-2026 12:44:53] [UPDATER] SuperCensor is up to date
+[12-01-2026 15:57:57] Loaded EnglishSwearWords.yml rules file
+[12-01-2026 15:57:57] Loaded exampleFile.yml rules file
+[12-01-2026 15:57:57] Loaded wordreplacerExample.yml rules file
+[12-01-2026 15:57:57] Loaded specialExample.yml rules file
+[12-01-2026 15:57:57] Loaded regexExample.regex regex rules file
+[12-01-2026 15:57:57] Loaded mute-player.yml PenaltyPointsRules file
+[12-01-2026 15:57:57] Loaded kick-player.yml PenaltyPointsRules file
+[12-01-2026 15:57:57] Loaded warn-player.yml PenaltyPointsRules file
+[12-01-2026 15:57:57] Loaded English (EN) messages file
+[12-01-2026 15:57:57] SuperCensor loaded in 243 ms
+[12-01-2026 15:57:59] [UPDATER] SuperCensor is up to date
+[12-01-2026 16:35:53] There was exception when executing command "kick %nick% [SC] Please calm down and stop breaking chat rules or you will be temporary muted." on player "navyyy
+[12-01-2026 17:15:02] SuperCensor disabled
+[12-01-2026 17:15:03] Loaded EnglishSwearWords.yml rules file
+[12-01-2026 17:15:03] Loaded exampleFile.yml rules file
+[12-01-2026 17:15:03] Loaded wordreplacerExample.yml rules file
+[12-01-2026 17:15:03] Loaded specialExample.yml rules file
+[12-01-2026 17:15:03] Loaded regexExample.regex regex rules file
+[12-01-2026 17:15:03] Loaded mute-player.yml PenaltyPointsRules file
+[12-01-2026 17:15:03] Loaded kick-player.yml PenaltyPointsRules file
+[12-01-2026 17:15:03] Loaded warn-player.yml PenaltyPointsRules file
+[12-01-2026 17:15:03] Loaded English (EN) messages file
+[12-01-2026 17:15:03] SuperCensor loaded in 80 ms
+[12-01-2026 17:15:03] [UPDATER] SuperCensor is up to date
+[12-01-2026 17:53:59] Loaded EnglishSwearWords.yml rules file
+[12-01-2026 17:53:59] Loaded exampleFile.yml rules file
+[12-01-2026 17:53:59] Loaded wordreplacerExample.yml rules file
+[12-01-2026 17:53:59] Loaded specialExample.yml rules file
+[12-01-2026 17:53:59] Loaded regexExample.regex regex rules file
+[12-01-2026 17:53:59] Loaded mute-player.yml PenaltyPointsRules file
+[12-01-2026 17:53:59] Loaded kick-player.yml PenaltyPointsRules file
+[12-01-2026 17:53:59] Loaded warn-player.yml PenaltyPointsRules file
+[12-01-2026 17:53:59] Loaded English (EN) messages file
+[12-01-2026 17:53:59] SuperCensor loaded in 186 ms
+[12-01-2026 17:54:00] [UPDATER] SuperCensor is up to date

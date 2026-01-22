@@ -1,0 +1,46 @@
+[21-01-2026 16:19:02] Loaded EnglishSwearWords.yml rules file
+[21-01-2026 16:19:02] Loaded exampleFile.yml rules file
+[21-01-2026 16:19:02] Loaded wordreplacerExample.yml rules file
+[21-01-2026 16:19:02] Loaded specialExample.yml rules file
+[21-01-2026 16:19:02] Loaded regexExample.regex regex rules file
+[21-01-2026 16:19:02] Loaded mute-player.yml PenaltyPointsRules file
+[21-01-2026 16:19:02] Loaded kick-player.yml PenaltyPointsRules file
+[21-01-2026 16:19:02] Loaded warn-player.yml PenaltyPointsRules file
+[21-01-2026 16:19:03] Loaded English (EN) messages file
+[21-01-2026 16:19:03] SuperCensor loaded in 237 ms
+[21-01-2026 16:19:03] [UPDATER] SuperCensor is up to date
+[21-01-2026 17:17:10] SuperCensor disabled
+[21-01-2026 17:51:52] Loaded EnglishSwearWords.yml rules file
+[21-01-2026 17:51:52] Loaded exampleFile.yml rules file
+[21-01-2026 17:51:52] Loaded wordreplacerExample.yml rules file
+[21-01-2026 17:51:52] Loaded specialExample.yml rules file
+[21-01-2026 17:51:52] Loaded regexExample.regex regex rules file
+[21-01-2026 17:51:52] Loaded mute-player.yml PenaltyPointsRules file
+[21-01-2026 17:51:52] Loaded kick-player.yml PenaltyPointsRules file
+[21-01-2026 17:51:52] Loaded warn-player.yml PenaltyPointsRules file
+[21-01-2026 17:51:52] Loaded English (EN) messages file
+[21-01-2026 17:51:52] SuperCensor loaded in 275 ms
+[21-01-2026 17:51:53] [UPDATER] SuperCensor is up to date
+[21-01-2026 18:34:31] Loaded EnglishSwearWords.yml rules file
+[21-01-2026 18:34:31] Loaded exampleFile.yml rules file
+[21-01-2026 18:34:31] Loaded wordreplacerExample.yml rules file
+[21-01-2026 18:34:31] Loaded specialExample.yml rules file
+[21-01-2026 18:34:31] Loaded regexExample.regex regex rules file
+[21-01-2026 18:34:31] Loaded mute-player.yml PenaltyPointsRules file
+[21-01-2026 18:34:31] Loaded kick-player.yml PenaltyPointsRules file
+[21-01-2026 18:34:31] Loaded warn-player.yml PenaltyPointsRules file
+[21-01-2026 18:34:31] Loaded English (EN) messages file
+[21-01-2026 18:34:31] SuperCensor loaded in 168 ms
+[21-01-2026 18:34:32] [UPDATER] SuperCensor is up to date
+[21-01-2026 20:05:01] SuperCensor disabled
+[21-01-2026 20:05:50] Loaded EnglishSwearWords.yml rules file
+[21-01-2026 20:05:50] Loaded exampleFile.yml rules file
+[21-01-2026 20:05:50] Loaded wordreplacerExample.yml rules file
+[21-01-2026 20:05:50] Loaded specialExample.yml rules file
+[21-01-2026 20:05:50] Loaded regexExample.regex regex rules file
+[21-01-2026 20:05:50] Loaded mute-player.yml PenaltyPointsRules file
+[21-01-2026 20:05:50] Loaded kick-player.yml PenaltyPointsRules file
+[21-01-2026 20:05:50] Loaded warn-player.yml PenaltyPointsRules file
+[21-01-2026 20:05:50] Loaded English (EN) messages file
+[21-01-2026 20:05:50] SuperCensor loaded in 174 ms
+[21-01-2026 20:05:51] [UPDATER] SuperCensor is up to date

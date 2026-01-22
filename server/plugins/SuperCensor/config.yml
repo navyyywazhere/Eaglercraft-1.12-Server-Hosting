@@ -1,0 +1,93 @@
+# SuperCensor v3.3 configuration file
+# Dev bukkit page: http://goo.gl/VNPQmp
+# For more informations and complete tutorial please visit: https://github.com/Wruczek/SuperCensor/wiki
+# Invalid configuration can crash the plugin. Before saving please check your config here: http://goo.gl/4QIux6
+# *** Additional informations ***
+# > Language: please change language in-game using /sc setlang command
+# > WordlistUpdater can be used to update wordlist on every server startup from remote URL. More info and format on wiki.
+# > SlowMode is an old SlowChat
+
+Language: en
+General:
+  UseUUID: true
+  AdminCensor: false
+AutoUpdater:
+  Enabled: true
+  AutoDownload: true
+  CheckOnServerStartup: true
+  CheckOnJoin: true
+Logger:
+  Enabled: true
+  Prefix: '[%date% %time%] '
+  TimeFormat: HH:mm:ss
+  DateFormat: dd-MM-yyyy
+WordlistUpdater:
+  Enabled: false
+  URL: http://example.com/api/wordlistupdater
+  SaveTo: remotewordlist.yml
+MessageFormat:
+  PluginPrefix: '&8[&6SC&8]&7'
+  UpdaterPrefix: '&8[&6UPDATER&8]&7'
+  CommandUsageFormat: '&8/&7sc &6%command% &6%usage%'
+  HelpEntryFormat: '&0- &8/&7sc &6%command%'
+  OldHelpEntryFormat: '&0- &8/&7sc &6%command% &8-&7 %description%'
+  OldPermissionEntryFormat: '&7• &6%permission% &8-&7 %description%'
+  PermissionEntryFormat: '&8• &b%permission%'
+AntiSpam:
+  AntiSpam:
+    Enabled: true
+    MinimumMessageRepeatTime: 700
+    MaximumNumberOfWarns: 5
+    RemoveWarnEvery: 30
+    PenaltyPoints: 30
+  AntiRepeat:
+    Enabled: true
+    AllowedRepeats: 3
+    CancelMessage: true
+    PenaltyPoints: 5
+ClearChat:
+  Lines:
+    Player: 100
+    Console: 300
+WordlistSettings:
+  SpecialCharters: ',. -_+-'
+  CancelMessage: true
+  DeepSearch: true
+  PenaltyPoints: 10
+  Replace:
+    Enabled: false
+    ReplaceTo:
+    - '*****'
+    - love
+    - like
+  RunCommands:
+    Enabled: false
+    Commands:
+    - kick %nick% You used inappropriate word (%swearword%)!
+    - say %nick% has been kicked for swearing!
+  Log:
+    Enabled: false
+    Format: 'Player %nick% swears %swearword% on chat. (Full message: %message%)'
+SlowMode:
+  Enabled: true
+  Time: 3
+  AlwaysCleanupOnQuit: true
+  PenaltyPoints: 1
+FunStuff:
+  AutoMessage:
+    Enabled: false
+    Interval: 60
+    DisplayInConsole: true
+    PlayNiceSoundOnDisplay: true
+    PauseOnEmptyServer: true
+    Messages:
+    - '&7Hello &6%nick%! &e&nThis&e is test message from AutoMessage system in &nSuperCensor&e!'
+    - |-
+      &eThis is second message!
+      &6You can make new line!
+  JoinMessage:
+    Change: false
+    Message: '&8[&a+&8] &6%nick%&7 joined the server'
+  QuitMessage:
+    Change: false
+    Message: '&8[&c-&8] &6%nick%&7 left the server'

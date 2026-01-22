@@ -1,0 +1,18 @@
+[
+  {
+    "uuid": "d12184f0-473a-3629-af1d-15c78b4732e0",
+    "name": "aiedenishim",
+    "created": "2026-01-12 18:34:05 +0000",
+    "source": "Server",
+    "expires": "forever",
+    "reason": "Banned by an operator."
+  },
+  {
+    "uuid": "b4077136-912e-38bc-8415-9f7e794566ef",
+    "name": "aieden_is_king",
+    "created": "2026-01-12 18:31:04 +0000",
+    "source": "Server",
+    "expires": "forever",
+    "reason": "Banned by an operator."
+  }
+]
